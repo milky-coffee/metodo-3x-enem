@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="pt-BR" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Material Gratuito ENEM | Revisão Inteligente</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <script src="/_sdk/element_sdk.js"></script>
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    * {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    
+    .gradient-hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+    }
+    
+    .gradient-cta {
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    }
+    
+    .gradient-cta:hover {
+      background: linear-gradient(135deg, #059669 0%, #047857 100%);
+    }
+    
+    .gradient-premium {
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    }
+    
+    .gradient-premium:hover {
+      background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+    }
+    
+    .card-product {
+      background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%);
+      border: 1px solid rgba(16, 185, 129, 0.2);
+    }
+    
+    .price-slash {
+      position: relative;
+    }
+    
+    .price-slash::after {
+      content: '';
+      position: absolute;
+      left: -4px;
+      right: -4px;
+      top: 50%;
+      height: 2px;
+      background: #ef4444;
+      transform: rotate(-8deg);
+    }
+    
+    .pulse-badge {
+      animation: pulse-green 2s infinite;
+    }
+    
+    @keyframes pulse-green {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4); }
+      50% { box-shadow: 0 0 0 12px rgba(16, 185, 129, 0); }
+    }
+    
+    .scroll-fade {
+      animation: fadeInUp 0.6s ease-out;
+    }
+    
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .check-item::before {
+      content: '✓';
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      background: #10b981;
+      color: white;
+      border-radius: 50%;
+      font-size: 12px;
+      font-weight: bold;
+      margin-right: 12px;
+      flex-shrink: 0;
+    }
+    
+    .pain-item::before {
+      content: '😫';
+      margin-right: 12px;
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full bg-slate-900 text-white overflow-x-hidden overflow-y-auto">
+  <div class="app-wrapper w-full min-h-full"><!-- HERO SECTION -->
+   <section class="gradient-hero px-5 pt-10 pb-12">
+    <div class="max-w-md mx-auto text-center"><!-- Badge Gratuito -->
+     <div class="inline-flex items-center gap-2 bg-emerald-500/20 border border-emerald-500/40 rounded-full px-4 py-2 mb-6 pulse-badge"><span class="text-emerald-400 text-sm font-semibold">🎁 100% GRATUITO</span>
+     </div><!-- Headline Principal -->
+     <h1 id="headline" class="text-3xl font-extrabold leading-tight mb-4"><span id="headline-1" class="text-white">Você não precisa estudar mais.</span><br><span id="headline-2" class="text-emerald-400">Precisa estudar melhor — e começar agora, de graça.</span></h1><!-- Subheadline -->
+     <p id="subheadline" class="text-slate-300 text-base mb-8 leading-relaxed">Revisão inteligente focada no ENEM.<br>
+       Método comprovado. Acesso imediato. Custo zero.</p><!-- CTA Principal --> <a href="#material" class="cta-main-btn block gradient-cta text-white font-bold text-lg px-6 py-4 rounded-xl shadow-lg shadow-emerald-500/30 transition-all duration-300 hover:scale-105 hover:shadow-emerald-500/50"> Quero acessar o material gratuito agora → </a>
+     <p class="text-slate-500 text-xs mt-4">Material Gratuito. Sem pegadinhas. Só começa.</p>
+    </div>
+   </section><!-- IDENTIFICAÇÃO COM A DOR -->
+   <section class="bg-slate-800/50 px-5 py-10">
+    <div class="max-w-md mx-auto">
+     <h2 class="text-xl font-bold text-center mb-6 text-slate-100">Se você sente isso, não está sozinho:</h2>
+     <div class="space-y-4">
+      <div class="flex items-center bg-slate-800 rounded-lg px-4 py-3 pain-item"><span class="text-slate-200">"Entendo a matéria, mas erro na questão"</span>
+      </div>
+      <div class="flex items-center bg-slate-800 rounded-lg px-4 py-3 pain-item"><span class="text-slate-200">"Reviso, mas esqueço rápido"</span>
+      </div>
+      <div class="flex items-center bg-slate-800 rounded-lg px-4 py-3 pain-item"><span class="text-slate-200">"Estudo muito e rendo pouco"</span>
+      </div>
+      <div class="flex items-center bg-slate-800 rounded-lg px-4 py-3 pain-item"><span class="text-slate-200">"Não sei por onde começar"</span>
+      </div>
+     </div>
+     <p class="text-center text-emerald-400 font-medium mt-6 text-sm">O problema não é você. É o método.</p>
+    </div>
+   </section><!-- APRESENTAÇÃO DO MATERIAL GRATUITO -->
+   <section id="material" class="px-5 py-12 bg-slate-900">
+    <div class="max-w-md mx-auto text-center"><!-- Badge Destaque -->
+     <div class="inline-block bg-emerald-500 text-white text-xs font-bold px-3 py-1 rounded-full mb-4">
+      MATERIAL PRINCIPAL
+     </div>
+     <h2 class="text-2xl font-bold mb-4">Revisão Inteligente<br><span class="text-emerald-400">para o ENEM</span></h2>
+     <p class="text-slate-300 text-sm mb-6 leading-relaxed">Um método simples e direto para revisar <strong class="text-white">o que realmente cai</strong> na prova, sem enrolação.</p><!-- Card Gratuito -->
+     <div class="bg-gradient-to-br from-emerald-500/20 to-emerald-600/10 border-2 border-emerald-500 rounded-2xl p-6 mb-6">
+      <div class="flex items-center justify-center gap-2 mb-4"><span class="text-4xl">📚</span>
+      </div>
+      <h3 class="text-xl font-bold text-white mb-2">Kit de Revisão Gratuito</h3>
+      <p class="text-slate-300 text-sm mb-4">Para quem quer começar a estudar de forma inteligente hoje mesmo.</p>
+      <div class="bg-emerald-500/30 rounded-lg py-3 px-4 mb-4"><span class="text-emerald-300 text-sm">Valor normal:</span> <span class="text-slate-400 text-sm line-through ml-1">R$32,90</span>
+       <div class="text-3xl font-extrabold text-emerald-400 mt-1">
+        R$ 0,00
+       </div><span class="text-emerald-300 text-xs">Grátis. De verdade.</span>
+      </div>
+      <ul class="text-left text-sm space-y-2 mb-4">
+       <li class="flex items-center text-slate-200 check-item">Como o ENEM cobra: Entenda o Jogo</li>
+       <li class="flex items-center text-slate-200 check-item">Guia de Revisão Rápida</li>
+       <li class="flex items-center text-slate-200 check-item">Dicas de Interpretação de Texto</li>
+       <li class="flex items-center text-slate-200 check-item">Checklist Pré-Prova</li>
+      </ul>
+     </div>
+    </div>
+   </section><!-- BENEFÍCIOS -->
+   <section class="px-5 py-10 bg-slate-800/30">
+    <div class="max-w-md mx-auto">
+     <h2 class="text-xl font-bold text-center mb-6">O que você vai ganhar:</h2>
+     <div class="grid grid-cols-2 gap-3">
+      <div class="bg-slate-800 rounded-xl p-4 text-center"><span class="text-2xl mb-2 block">🎯</span> <span class="text-sm font-medium text-slate-200">Mais clareza</span>
+      </div>
+      <div class="bg-slate-800 rounded-xl p-4 text-center"><span class="text-2xl mb-2 block">🧠</span> <span class="text-sm font-medium text-slate-200">Menos confusão</span>
+      </div>
+      <div class="bg-slate-800 rounded-xl p-4 text-center"><span class="text-2xl mb-2 block">📈</span> <span class="text-sm font-medium text-slate-200">Revisão estratégica</span>
+      </div>
+      <div class="bg-slate-800 rounded-xl p-4 text-center"><span class="text-2xl mb-2 block">💪</span> <span class="text-sm font-medium text-slate-200">Mais confiança</span>
+      </div>
+     </div>
+    </div>
+   </section><!-- POR QUE FUNCIONA -->
+   <section class="px-5 py-10 bg-slate-900">
+    <div class="max-w-md mx-auto">
+     <h2 class="text-xl font-bold text-center mb-6">Por que funciona no ENEM?</h2>
+     <div class="space-y-4">
+      <div class="flex gap-3 bg-slate-800/50 rounded-lg p-4"><span class="text-emerald-400 text-xl">💡</span>
+       <div>
+        <p class="text-sm text-slate-200"><strong class="text-white">O ENEM cobra raciocínio,</strong> não decoreba.</p>
+       </div>
+      </div>
+      <div class="flex gap-3 bg-slate-800/50 rounded-lg p-4"><span class="text-emerald-400 text-xl">📖</span>
+       <div>
+        <p class="text-sm text-slate-200"><strong class="text-white">Interpretação vale mais</strong> que memória.</p>
+       </div>
+      </div>
+      <div class="flex gap-3 bg-slate-800/50 rounded-lg p-4"><span class="text-emerald-400 text-xl">✅</span>
+       <div>
+        <p class="text-sm text-slate-200"><strong class="text-white">Este material prepara você</strong> para pensar como a prova exige.</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- TRANSIÇÃO PARA COMPLEMENTARES -->
+   <section class="px-5 py-10 bg-gradient-to-b from-slate-900 to-slate-800">
+    <div class="max-w-md mx-auto text-center">
+     <div class="inline-block bg-amber-500/20 border border-amber-500/40 rounded-full px-4 py-2 mb-4"><span class="text-amber-400 text-sm font-medium">🚀 ACELERE SEUS RESULTADOS</span>
+     </div>
+     <h2 class="text-xl font-bold mb-4">Quer ir além do básico?</h2>
+     <p class="text-slate-300 text-sm leading-relaxed">Quem quer <strong class="text-white">acelerar resultados</strong> e manter <strong class="text-white">progresso contínuo</strong> pode aproveitar materiais complementares com <span class="text-amber-400 font-semibold">desconto exclusivo.</span></p>
+    </div>
+   </section><!-- PRODUTOS COMPLEMENTARES -->
+   <section class="px-5 py-10 bg-slate-800">
+    <div class="max-w-md mx-auto space-y-5"><!-- Produto 1: KRIE -->
+     <div class="card-product rounded-2xl p-5 relative overflow-hidden">
+      <div class="absolute top-3 right-3 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">
+       -64%
+      </div>
+      <div class="flex items-start gap-4"><span class="text-3xl">📘</span>
+       <div class="flex-1">
+        <h3 class="font-bold text-white mb-1">KRIE – Kit de Revisão Inteligente</h3>
+        <p class="text-slate-400 text-xs mb-3">Revisões visuais + método Feynman + questões estratégicas</p>
+        <div class="flex items-center gap-2"><span class="text-slate-500 text-sm price-slash">R$69,90</span> <span class="text-emerald-400 font-bold text-lg">R$24,90</span>
+        </div>
+       </div>
+      </div>
+     </div><!-- Produto 2: Como Pensar -->
+     <div class="card-product rounded-2xl p-5 relative overflow-hidden">
+      <div class="absolute top-3 right-3 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">
+       -54%
+      </div>
+      <div class="flex items-start gap-4"><span class="text-3xl">🧠</span>
+       <div class="flex-1">
+        <h3 class="font-bold text-white mb-1">Como Pensar no ENEM</h3>
+        <p class="text-slate-400 text-xs mb-3">Raciocínio e estratégia de prova</p>
+        <div class="flex items-center gap-2"><span class="text-slate-500 text-sm price-slash">R$42,90</span> <span class="text-emerald-400 font-bold text-lg">R$19,90</span>
+        </div>
+       </div>
+      </div>
+     </div><!-- Produto 3: Cronograma -->
+     <div class="card-product rounded-2xl p-5 relative overflow-hidden">
+      <div class="absolute top-3 right-3 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">
+       -75%
+      </div>
+      <div class="flex items-start gap-4"><span class="text-3xl">📅</span>
+       <div class="flex-1">
+        <h3 class="font-bold text-white mb-1">Cronograma Estratégico</h3>
+        <p class="text-slate-400 text-xs mb-3">Plano de estudos inteligente</p>
+        <div class="flex items-center gap-2"><span class="text-slate-500 text-sm price-slash">R$39,90</span> <span class="text-emerald-400 font-bold text-lg">R$9,90</span>
+        </div>
+       </div>
+      </div>
+     </div><!-- Produto 4: Notion -->
+     <div class="card-product rounded-2xl p-5 relative overflow-hidden">
+      <div class="absolute top-3 right-3 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">
+       -59%
+      </div>
+      <div class="flex items-start gap-4"><span class="text-3xl">📊</span>
+       <div class="flex-1">
+        <h3 class="font-bold text-white mb-1">Template Notion ENEM</h3>
+        <p class="text-slate-400 text-xs mb-3">Organização e acompanhamento de progresso</p>
+        <div class="flex items-center gap-2"><span class="text-slate-500 text-sm price-slash">R$72,90</span> <span class="text-emerald-400 font-bold text-lg">R$29,90</span>
+        </div>
+       </div>
+      </div>
+     </div><!-- Total Economia -->
+     <div class="bg-emerald-500/20 border border-emerald-500/40 rounded-xl p-4 text-center">
+      <p class="text-slate-300 text-sm">Kit completo: de <span class="line-through">R$225,60</span> por</p>
+      <p class="text-2xl font-extrabold text-emerald-400">R$84,60</p>
+      <p class="text-emerald-300 text-xs mt-1">Economia de R$141,00</p>
+     </div>
+    </div>
+   </section><!-- BLOCO DE DECISÃO -->
+   <section class="px-5 py-12 bg-gradient-to-b from-slate-800 to-slate-900">
+    <div class="max-w-md mx-auto">
+     <h2 class="text-2xl font-bold text-center mb-2">Chegou a hora de decidir</h2>
+     <p class="text-slate-400 text-center text-sm mb-8">Qual caminho você vai escolher?</p><!-- OPÇÃO 1 - PREMIUM -->
+     <div class="bg-gradient-to-br from-amber-500/20 to-amber-600/10 border-2 border-amber-500 rounded-2xl p-6 mb-4 relative">
+      <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-amber-500 text-slate-900 text-xs font-bold px-3 py-1 rounded-full">
+       RECOMENDADO
+      </div>
+      <h3 class="text-lg font-bold text-center mb-3 mt-2">Material Gratuito + Kit Completo</h3>
+      <ul class="text-sm space-y-2 mb-5">
+       <li class="flex items-center text-slate-200 check-item">Materiais completos e organizados</li>
+       <li class="flex items-center text-slate-200 check-item">Aprendizado acelerado</li>
+       <li class="flex items-center text-slate-200 check-item">Progresso contínuo e estruturado</li>
+       <li class="flex items-center text-slate-200 check-item">Esforço proporcional aos resultados</li>
+      </ul><a href="https://checkout.ticto.app/O63598DD7" class="cta-premium-btn block gradient-premium text-slate-900 font-bold text-center px-6 py-4 rounded-xl shadow-lg transition-all duration-300 hover:scale-105"> Quero evoluir mais rápido → </a>
+      <p class="text-center text-amber-300/70 text-xs mt-3">Gratuito + R$84,60 no kit completo</p>
+      <p class="text-center text-amber-300/70 text-xs mt-3">(Mas lembre-se, você pode escolher quais bônus você quer levar. Você não é obrigado a levar tudo. Estude com a gente, do seu jeito, no seu tempo.)</p>
+     </div><!-- OPÇÃO 2 - GRATUITO -->
+     <div class="bg-slate-800/50 border border-slate-700 rounded-2xl p-5">
+      <h3 class="text-base font-semibold text-center mb-3 text-slate-300">Apenas o Material Gratuito</h3>
+      <p class="text-slate-400 text-xs text-center mb-4 leading-relaxed">Comece sem pagar nada — mas deixe de levar materiais que fariam diferença na sua organização e desempenho.</p><a href="https://checkout.ticto.app/O6832819C" class="cta-free-btn block bg-slate-700 hover:bg-slate-600 text-slate-300 font-medium text-center px-6 py-3 rounded-xl transition-all duration-300"> Quero apenas o gratuito </a>
+     </div>
+    </div>
+   </section><!-- FECHAMENTO MOTIVADOR -->
+   <section class="px-5 py-12 bg-slate-900">
+    <div class="max-w-md mx-auto text-center"><span class="text-5xl mb-4 block">🎯</span>
+     <h2 class="text-xl font-bold mb-4">O primeiro passo é gratuito.<br><span class="text-emerald-400">A decisão é sua.</span></h2>
+     <p class="text-slate-300 text-sm leading-relaxed mb-6">Começar agora é sempre melhor que adiar.<br>
+       Cada dia conta. Cada escolha define seu ritmo.</p><a href="#material" class="cta-final-btn inline-block gradient-cta text-white font-bold px-8 py-4 rounded-xl shadow-lg shadow-emerald-500/30 transition-all duration-300 hover:scale-105"> Começar agora — é grátis </a>
+     <p class="text-slate-500 text-xs mt-6">© 2024 · Feito com 💚 para quem quer passar no ENEM</p>
+    </div>
+   </section>
+  </div>
+  <script>
+    const defaultConfig = {
+      headline_part1: "Você não precisa estudar mais.",
+      headline_part2: "Precisa estudar melhor — e começar agora, de graça.",
+      subheadline: "Revisão inteligente focada no ENEM. Método comprovado. Acesso imediato. Custo zero.",
+      cta_main: "Quero acessar o material gratuito agora →",
+      cta_secondary: "Quero apenas o gratuito",
+      background_color: "#0f172a",
+      surface_color: "#1e293b",
+      text_color: "#e2e8f0",
+      primary_action_color: "#10b981",
+      secondary_action_color: "#f59e0b"
+    };
+
+    async function onConfigChange(config) {
+      // Update headline
+      const headline1 = document.getElementById('headline-1');
+      const headline2 = document.getElementById('headline-2');
+      if (headline1) headline1.textContent = config.headline_part1 || defaultConfig.headline_part1;
+      if (headline2) headline2.textContent = config.headline_part2 || defaultConfig.headline_part2;
+      
+      // Update subheadline
+      const subheadline = document.getElementById('subheadline');
+      if (subheadline) subheadline.innerHTML = (config.subheadline || defaultConfig.subheadline).replace(/\n/g, '<br>');
+      
+      // Update CTA buttons
+      const ctaMainBtns = document.querySelectorAll('.cta-main-btn, .cta-final-btn');
+      ctaMainBtns.forEach(btn => {
+        if (btn.classList.contains('cta-final-btn')) {
+          btn.textContent = 'Começar agora — é grátis';
+        } else {
+          btn.textContent = config.cta_main || defaultConfig.cta_main;
+        }
+      });
+      
+      const ctaFreeBtn = document.querySelector('.cta-free-btn');
+      if (ctaFreeBtn) ctaFreeBtn.textContent = config.cta_secondary || defaultConfig.cta_secondary;
+      
+      // Apply colors
+      const bgColor = config.background_color || defaultConfig.background_color;
+      const surfaceColor = config.surface_color || defaultConfig.surface_color;
+      const textColor = config.text_color || defaultConfig.text_color;
+      const primaryColor = config.primary_action_color || defaultConfig.primary_action_color;
+      const secondaryColor = config.secondary_action_color || defaultConfig.secondary_action_color;
+      
+      document.body.style.backgroundColor = bgColor;
+      
+      // Update surface colors
+      document.querySelectorAll('.bg-slate-800, .bg-slate-800\\/50').forEach(el => {
+        el.style.backgroundColor = surfaceColor;
+      });
+      
+      // Update text colors
+      document.querySelectorAll('.text-slate-200, .text-slate-300').forEach(el => {
+        el.style.color = textColor;
+      });
+      
+      // Update primary action buttons
+      document.querySelectorAll('.gradient-cta').forEach(el => {
+        el.style.background = `linear-gradient(135deg, ${primaryColor} 0%, ${primaryColor}dd 100%)`;
+      });
+      
+      // Update secondary action elements
+      document.querySelectorAll('.gradient-premium').forEach(el => {
+        el.style.background = `linear-gradient(135deg, ${secondaryColor} 0%, ${secondaryColor}dd 100%)`;
+      });
+    }
+
+    function mapToCapabilities(config) {
+      return {
+        recolorables: [
+          {
+            get: () => config.background_color || defaultConfig.background_color,
+            set: (value) => {
+              config.background_color = value;
+              window.elementSdk.setConfig({ background_color: value });
+            }
+          },
+          {
+            get: () => config.surface_color || defaultConfig.surface_color,
+            set: (value) => {
+              config.surface_color = value;
+              window.elementSdk.setConfig({ surface_color: value });
+            }
+          },
+          {
+            get: () => config.text_color || defaultConfig.text_color,
+            set: (value) => {
+              config.text_color = value;
+              window.elementSdk.setConfig({ text_color: value });
+            }
+          },
+          {
+            get: () => config.primary_action_color || defaultConfig.primary_action_color,
+            set: (value) => {
+              config.primary_action_color = value;
+              window.elementSdk.setConfig({ primary_action_color: value });
+            }
+          },
+          {
+            get: () => config.secondary_action_color || defaultConfig.secondary_action_color,
+            set: (value) => {
+              config.secondary_action_color = value;
+              window.elementSdk.setConfig({ secondary_action_color: value });
+            }
+          }
+        ],
+        borderables: [],
+        fontEditable: undefined,
+        fontSizeable: undefined
+      };
+    }
+
+    function mapToEditPanelValues(config) {
+      return new Map([
+        ["headline_part1", config.headline_part1 || defaultConfig.headline_part1],
+        ["headline_part2", config.headline_part2 || defaultConfig.headline_part2],
+        ["subheadline", config.subheadline || defaultConfig.subheadline],
+        ["cta_main", config.cta_main || defaultConfig.cta_main],
+        ["cta_secondary", config.cta_secondary || defaultConfig.cta_secondary]
+      ]);
+    }
+
+    // Initialize SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities,
+        mapToEditPanelValues
+      });
+    }
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c9df4bcd6cc6cf3',t:'MTc3MDQxNTYwMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
